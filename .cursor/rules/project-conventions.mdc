@@ -1,9 +1,9 @@
 ---
-description: Project language and comment style for mp-001
+description: Project language and comment style for Pitch Tracker
 alwaysApply: true
 ---
 
-# mp-001 Conventions
+# Pitch Tracker conventions
 
 - Use **English** for all code, comments, docs, and UI strings.
 - Keep comments **minimal**: only when necessary for non-obvious behavior or intent.

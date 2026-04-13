@@ -1,6 +1,6 @@
-# mp-001 Documentation
+# Pitch Tracker — documentation
 
-Documentation for the mp-001 hand-tracking application and the **baseball ball grip measurement** feature.
+Documentation for the Pitch Tracker hand-tracking application and the **baseball ball grip measurement** feature.
 
 ## Contents
 

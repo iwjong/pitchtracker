@@ -4,6 +4,7 @@ obj/
 *.a
 bin/*.app
 bin/*_debug.app
+bin/*Debug.app
 bin/*.dylib
 xcuserdata/
 *.xcuserstate

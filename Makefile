@@ -16,7 +16,7 @@ PROJECT_AFTER := $(MAKE) fix-app-bundle
 include $(OF_ROOT)/libs/openFrameworksCompiled/project/makefileCommon/compile.project.mk
 
 # Copy addon dylibs (e.g. libpython3.11.dylib) into the app bundle so the app finds them when launched from Finder or make RunRelease.
-APP_BIN_NAME ?= mp-001
+APP_BIN_NAME ?= $(APPNAME)
 fix-app-bundle:
 	@mkdir -p bin/$(APP_BIN_NAME).app/Contents/MacOS
 	@cp -f bin/*.dylib bin/$(APP_BIN_NAME).app/Contents/MacOS/ 2>/dev/null || true
